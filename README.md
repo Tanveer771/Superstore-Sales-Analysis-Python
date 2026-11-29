@@ -1,6 +1,5 @@
 # Superstore-Sales-Analysis-Python
 Python-based sales data analysis using Pandas and Matplotlib, covering data cleaning, exploratory data analysis, business metrics and data visualization.
-
 ## Project Overview
 
 This project focuses on analysing Superstore sales data using Python. The objective is to explore sales performance, identify business trends, examine product and regional performance, and extract meaningful insights from the dataset.
